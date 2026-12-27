@@ -26,7 +26,7 @@ func _enter_tree() -> void:
 		for event in _customized_controls[action]:
 			for old_event in InputMap.action_get_events(action):
 				if (_event_types_match(event, old_event)):
-					InputMap.action_erase_event(action, event)
+					InputMap.action_erase_event(action, old_event)
 			InputMap.action_add_event(action, event)
 
 
